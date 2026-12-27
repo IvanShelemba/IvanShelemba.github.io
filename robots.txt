@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ivanshelemba.github.io/sitemap.xml
