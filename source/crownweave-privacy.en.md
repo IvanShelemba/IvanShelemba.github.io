@@ -33,6 +33,10 @@ While a host is gathering players, anyone on the same local network can see that
 
 Do not use your full name as a player name, and send invitations only to people you trust.
 
+## Age range
+
+On Android, the game asks Google Play whether the law where you live requires apps to consider your age. Only if it does, Google Play tells the game your age range and whether it has been confirmed. The game uses this only to open or close play with friends. Playing alone is always open. The age range is not saved, and it is not sent to the developer, other players or anyone else. Elsewhere the game does not receive your age.
+
 ## Children
 
 CrownWeave is not made for children under 13, and the game does not knowingly collect their data. If you think a child has sent the developer personal data, write to the address below and it will be deleted.
